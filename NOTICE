@@ -1,0 +1,18 @@
+EMGTRAINNER
+Copyright 2026 The EMGTRAINNER authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE),
+except for the third-party components listed below, which keep their own
+licenses.
+
+Third-party components
+
+uMyo_BLE library
+  Files: codigo_esp32/emgtrainner/uMyo_BLE.h, codigo_esp32/emgtrainner/uMyo_BLE.cpp,
+         codigo_esp32/hola/uMyo_BLE.h, codigo_esp32/hola/uMyo_BLE.cpp,
+         codigo_esp32/firmware/lib/uMyo_BLE/uMyo_BLE.h,
+         codigo_esp32/firmware/lib/uMyo_BLE/uMyo_BLE.cpp
+  Copyright (c) 2022, 2023 Ultimate Robotics
+  License: GNU Lesser General Public License, version 2.1 or (at your option)
+           any later version. These files are not licensed under Apache-2.0 and
+           keep their original license headers.
