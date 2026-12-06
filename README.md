@@ -208,7 +208,11 @@ origen, por lo que el despliegue depende del reverse proxy.
 
 ## Licencia
 
-Proyecto privado con fines académicos.
+El código de este repositorio se distribuye bajo la licencia Apache 2.0 (ver
+[LICENSE](LICENSE)). Los componentes de terceros que conservan su propia licencia,
+como la biblioteca uMyo_BLE del firmware (LGPL 2.1 o posterior), se listan en
+[NOTICE](NOTICE). Los datos de sesiones no forman parte del repositorio ni de esta
+licencia (ver [docs/data-governance.md](docs/data-governance.md)).
 
 ## Autores
 
