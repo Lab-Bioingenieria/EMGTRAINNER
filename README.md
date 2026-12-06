@@ -205,6 +205,7 @@ origen, por lo que el despliegue depende del reverse proxy.
 - [Inventario y seguridad del hardware](docs/hardware-inventory.md)
 - [Tabla de movimientos de la mano](docs/motion-table.md)
 - [Gobernanza de datos](docs/data-governance.md)
+- [Auditoría del clasificador sEMG (research/)](research/README.md)
 
 ## Licencia
 
